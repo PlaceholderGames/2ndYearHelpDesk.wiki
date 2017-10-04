@@ -4,8 +4,8 @@ Here is a link to a Discord server full of game developers/animators/etc... that
 
 Katherine and James showed it to me a while back :)
 
-###Discord:
+## Discord:
 <https://discord.gg/k2MSw5B>
 
-###Twitter
+## Twitter
 <https://twitter.com/GameDevNetwork_>
