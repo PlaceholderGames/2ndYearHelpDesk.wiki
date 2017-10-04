@@ -1,3 +1,4 @@
+# Game Dev Network
 Hey guys!
 
 Here is a link to a Discord server full of game developers/animators/etc... that may prove useful for you. If you cannot animate or do something, you can ask for help in the server and 9/10 times somebody will help you!
